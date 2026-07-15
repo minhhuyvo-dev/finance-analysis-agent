@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Finance Analysis Agent
+cache/
+reports/
+
+# OS
+.DS_Store
